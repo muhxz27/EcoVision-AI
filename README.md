@@ -1,9 +1,32 @@
 
+<div align="center">
+
+# ♻️ EcoVision AI
+
+### AI-Powered Waste Classification System
+
+**Making waste identification smarter, one image at a time.**
+
+[![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)](https://python.org)
+[![Streamlit](https://img.shields.io/badge/Streamlit-App-red?logo=streamlit)](https://streamlit.io)
+[![ONNX](https://img.shields.io/badge/ONNX-Runtime-purple)](https://onnx.ai/)
+
+</div>
 # ♻️ EcoVision AI
 
 ### AI-Powered Waste Classification System
 
 EcoVision AI is a computer vision project that uses deep learning to classify waste images into six categories. It aims to make waste identification easier through an interactive web application.
+
+## 🌍 About the Project
+
+EcoVision AI is a deep learning-based waste classification application built using **MobileNetV2 transfer learning**.
+
+Users can upload an image of a waste item, and the model predicts which of the six supported categories it belongs to.
+
+The application also displays confidence scores and a probability breakdown to make predictions easier to understand.
+
+Built as a practical exploration of computer vision, deep learning, and AI-powered sustainability.
 
 ## 🚀 Features
 
@@ -44,11 +67,16 @@ The model accepts RGB images resized to 224 × 224 pixels and produces predictio
 
 ## 📊 Model Performance
 
-Previously recorded test accuracy: **80.68%**
+| Metric | Result |
+|---|---:|
+| Test Accuracy | **80.68%** |
+| Number of Classes | 6 |
+| Input Image Size | 224 × 224 |
+| Model Architecture | MobileNetV2 |
 
-The model was evaluated using a separate test dataset.
+The model was evaluated on a separate test dataset containing images from all six waste categories.
 
-Performance may vary depending on image quality, lighting, object appearance and background.
+Performance may vary depending on image quality, lighting, object appearance, and background.
 
 ## 📁 Project Structure
 
@@ -63,11 +91,16 @@ EcoVision-AI/
 │   └── waste_classifier.onnx
 │
 ├── notebooks/
+│   └── 01_dataset_exploration.ipynb
 │
 ├── src/
 │   └── predict.py
 │
+├── data/                  # Excluded from GitHub
+│
+├── main.py
 ├── test_prediction.py
+├── requirements.txt
 ├── .gitignore
 └── README.md
 ```
@@ -77,7 +110,7 @@ EcoVision-AI/
 1. Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/muhxz27/EcoVision-AI.git
 ```
 
 2. Navigate to the project:
@@ -125,5 +158,4 @@ Version 1.0 — Core classification application implemented.
 
 ## 📜 License
 
-To be decided.
-```
+This project is currently available for educational and portfolio purposes.
