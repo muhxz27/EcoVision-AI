@@ -28,6 +28,11 @@ The application also displays confidence scores and a probability breakdown to m
 
 Built as a practical exploration of computer vision, deep learning, and AI-powered sustainability.
 
+## 🚀 Live Demo
+
+Try EcoVision AI here:
+https://ecovision-ai-mz.streamlit.app/
+
 ## 🎬 Project Demo
 
 ![EcoVision AI Demo](assets/ecovision-demo.gif)
