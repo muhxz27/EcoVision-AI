@@ -30,8 +30,9 @@ Built as a practical exploration of computer vision, deep learning, and AI-power
 
 ## 🚀 Live Demo
 
-Try EcoVision AI here:
-https://ecovision-ai-mz.streamlit.app/
+Try the deployed application here:
+
+**[Launch EcoVision AI](https://ecovision-ai-mz.streamlit.app/)**
 
 ## 🎬 Project Demo
 
